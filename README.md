@@ -1,0 +1,2 @@
+# Optimizing-workforce-management-through-attendance-Analytics-Excel-
+This project is an interactive employee attendance dashboard designed with Excel to monitor workforce presence, punctuality, and departmental trends. By visualizing attendance data, the dashboard enables HR and department heads to identify patterns of absenteeism and make data-driven decisions to improve organizational discipline and productivity.
